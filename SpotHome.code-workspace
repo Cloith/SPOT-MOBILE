@@ -1,0 +1,14 @@
+{
+  "folders": [
+    {
+      "path": "spot_mobile",
+    },
+    {
+      "path": "spot_broker",
+    },
+    {
+      "path": "spot_device",
+    },
+  ],
+  "settings": {},
+}
